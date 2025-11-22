@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "name": "Dr. Lucy",
+        "specialty": "General Physician",
+        "qualification": "MBBS, MD (Gen Med)",
+        "registration_no": "KMC-45892",
+        "experience": "10 Years",
+        "languages": "English, Hindi, Kannada",
+        "rating": "4.9",
+        "fee": "₹500",
+        "timings": "Mon - Sat | 10:00 AM - 2:00 PM",
+        "clinic_name": "City Care Clinic",
+        "clinic_address": "4th Block, Jayanagar, Bangalore",
+        "contact": "+91-9035111845",
+        "img": "https://img.freepik.com/free-photo/woman-doctor-wearing-lab-coat-with-stethoscope-isolated_1303-29791.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Dr. Sharanabasava",
+        "specialty": "Pediatrician",
+        "qualification": "MBBS, DCH",
+        "registration_no": "KMC-22109",
+        "experience": "15 Years",
+        "languages": "English, Kannada, Kannada",
+        "rating": "4.8",
+        "fee": "₹600",
+        "timings": "Mon - Fri | 4:00 PM - 8:00 PM",
+        "clinic_name": "Tiny Tots Care",
+        "clinic_address": "Indiranagar, Bangalore",
+        "contact": "+91-6364358769",
+        "img": "https://img.freepik.com/free-photo/doctor-smiling-with-stethoscope_1154-36.jpg"
+    }
+]

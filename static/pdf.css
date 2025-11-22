@@ -1,0 +1,53 @@
+/* PDF REPORT STYLING */
+
+.pdf-container {
+    font-family: "Inter", sans-serif;
+    padding: 30px;
+    font-size: 14px;
+}
+
+.pdf-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.pdf-header h1 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.pdf-section {
+    margin-bottom: 20px;
+}
+
+.pdf-box {
+    padding: 12px;
+    border: 1px solid #999;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.pdf-title {
+    font-size: 18px;
+    border-bottom: 2px solid #444;
+    margin-bottom: 10px;
+    padding-bottom: 4px;
+}
+
+.interaction-severe { 
+    background: #ffcccc; 
+    border-left: 5px solid red; 
+    padding: 10px;
+}
+
+.interaction-moderate { 
+    background: #fff5cc; 
+    border-left: 5px solid #e0ac00; 
+    padding: 10px;
+}
+
+.interaction-mild { 
+    background: #d4f8d4; 
+    border-left: 5px solid #38a169; 
+    padding: 10px;
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>{{ title if title else "MedVision AI" }}</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="/static/dark-mode.css">
+    <link rel="stylesheet" href="/static/pdf.css">
+
+    <link rel="icon" type="image/png" href="/static/favicon.png">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <div id="sidebar" class="sidebar">
+        <div class="sidebar-title">MedVision AI</div>
+
+        <a href="/" class="side-link {% if active=='home' %}active{% endif %}">
+            <span class="side-icon">🏠</span>
+            <span class="side-text">Home</span>
+        </a>
+
+        <a href="/history" class="side-link {% if active=='history' %}active{% endif %}">
+            <span class="side-icon">📜</span>
+            <span class="side-text">History</span>
+        </a>
+
+        <!-- CHAT LINK -->
+        <a href="/chat" class="side-link {% if active=='chat' %}active{% endif %}">
+            <span class="side-icon">💬</span>
+            <span class="side-text">Chat Support</span>
+        </a>
+
+        <!-- NEW CONSULT LINK -->
+        <a href="/consult" class="side-link {% if active=='consult' %}active{% endif %}">
+            <span class="side-icon">🩺</span>
+            <span class="side-text">Consult Doctors</span>
+        </a>
+
+        <a href="/about" class="side-link {% if active=='about' %}active{% endif %}">
+            <span class="side-icon">ℹ️</span>
+            <span class="side-text">About</span>
+        </a>
+    </div>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <button class="menu-btn" onclick="toggleSidebar()">☰</button>
+        <div class="nav-title">Dashboard</div>
+        <button class="mode-toggle" onclick="toggleTheme()">🌙</button>
+    </div>
+
+    <!-- MAIN CONTENT AREA -->
+    <div class="main-content" id="mainContent">
+        {% block content %}
+        {% endblock %}
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-box" class="toast-box"></div>
+
+    <!-- JavaScript -->
+    <script src="/static/app.js?v=4"></script>
+</body>
+
+</html>

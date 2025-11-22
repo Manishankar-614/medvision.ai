@@ -1,0 +1,27 @@
+# --- Python ---
+__pycache__/
+*.pyc
+
+# --- Virtual Environments ---
+# Depending on what you named your virtual environment folder
+venv/
+env/
+messi/
+
+# --- Database ---
+# Ignore local SQLite databases so you don't push test data
+*.db
+*.sqlite3
+
+# --- Uploads and Generated Files ---
+# Ignore user uploads and generated PDFs.
+# The code should create this folder if it doesn't exist.
+uploads/
+
+# --- OS Generated Files ---
+.DS_Store
+Thumbs.db
+
+# --- Environment Variables / Secrets (IMPORTANT) ---
+# If you ever use API keys, put them in a .env file and ignore it.
+.env

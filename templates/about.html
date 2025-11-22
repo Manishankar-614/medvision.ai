@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="about-wrapper fade-in">
+
+    <div class="about-hero">
+        <h1 class="gradient-text">MedVision AI</h1>
+        <p class="subtitle">Intelligent Prescription Digitization & Safety Analysis</p>
+    </div>
+
+    <div class="about-card mission-card">
+        <h3>🚀 Our Mission</h3>
+        <p>
+            Handwritten prescriptions can be difficult to read, leading to medication errors. 
+            <strong>MedVision AI</strong> bridges the gap between doctor notes and patient understanding 
+            by digitizing text and providing instant safety checks.
+        </p>
+    </div>
+
+    <h3 class="section-title">✨ Key Features</h3>
+    <div class="features-grid">
+        <div class="feature-item">
+            <div class="icon-box">🔍</div>
+            <h4>OCR Engine</h4>
+            <p>Extracts text from images using advanced optical character recognition.</p>
+        </div>
+        <div class="feature-item">
+            <div class="icon-box">💊</div>
+            <h4>Drug Identification</h4>
+            <p>Normalizes brand names (e.g., "Calpol") to generic names (e.g., "Paracetamol").</p>
+        </div>
+        <div class="feature-item">
+            <div class="icon-box">⚠️</div>
+            <h4>Interaction Checker</h4>
+            <p>Cross-references detected drugs against a database of known harmful interactions.</p>
+        </div>
+        <div class="feature-item">
+            <div class="icon-box">👶</div>
+            <h4>Pediatric Calculator</h4>
+            <p>Calculates safe dosage limits based on child weight and age.</p>
+        </div>
+    </div>
+
+    <div class="about-card tech-card">
+        <h3>🛠️ Technology Stack</h3>
+        <div class="tech-stack-container">
+            <span class="tech-badge">Python (Flask)</span>
+            <span class="tech-badge">OCR.space API</span>
+            <span class="tech-badge">SQLite</span>
+            <span class="tech-badge">ReportLab (PDF)</span>
+            <span class="tech-badge">HTML5 / CSS3</span>
+        </div>
+    </div>
+
+    <div class="disclaimer-box">
+        <h3>⚠️ Medical Disclaimer</h3>
+        <p>
+            This application is for <strong>educational and informational purposes only</strong>. 
+            The AI analysis may contain errors. Always consult a certified physician or pharmacist 
+            before administering medication. Do not rely solely on this software for medical decisions.
+        </p>
+    </div>
+
+</div>
+
+{% endblock %}

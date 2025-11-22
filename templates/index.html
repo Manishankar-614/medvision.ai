@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+{% block content %}
+
+<!-- Floating Background Decoration -->
+<div class="blob blob-1"></div>
+<div class="blob blob-2"></div>
+
+<div class="upload-section">
+
+    <div class="upload-card">
+
+        <h2>Upload Prescription</h2>
+        <!-- Typewriter Effect Class Added -->
+        <p class="typewriter">AI extracts text, detects medicines, interactions & dosage.</p>
+
+        <!-- Form -->
+        <form id="uploadForm" action="/process" method="POST" enctype="multipart/form-data">
+
+            <!-- HIDDEN FILE INPUT (Name must be 'file') -->
+            <!-- Logic handled by JS -->
+            <input type="file" id="fileInput" name="file" accept="image/*" style="display:none;" onchange="handleFileSelect(this)">
+
+            <!-- CLICKABLE DROP AREA WITH SCANNER ANIMATION -->
+            <div class="drop-area" id="drop-area"
+                 onclick="document.getElementById('fileInput').click();"
+                 ondragover="handleDragOver(event)"
+                 ondrop="handleDrop(event)">
+                
+                <!-- Scanner Beam -->
+                <div class="scanner-line"></div>
+
+                <div class="icon-wrapper">
+                    <span class="upload-icon">📄</span>
+                </div>
+                
+                <p>Drag & Drop Image</p>
+                <span>or</span>
+                <span class="file-label">Browse File</span>
+            </div>
+
+            <div id="progressContainer" class="progress-container hidden">
+                <div id="progressBar" class="progress-bar"></div>
+            </div>
+
+            <!-- USER-FRIENDLY INPUTS -->
+            <div class="input-group-row">
+                <div class="input-wrapper">
+                    <label>Child Age (Years)</label>
+                    <div class="number-control">
+                        <button type="button" class="num-btn" onclick="adjustValue('age_years', -1)">−</button>
+                        <input type="number" id="age_years" name="age_years" class="input-box centered" placeholder="5">
+                        <button type="button" class="num-btn" onclick="adjustValue('age_years', 1)">+</button>
+                    </div>
+                </div>
+
+                <div class="input-wrapper">
+                    <label>Child Weight (kg)</label>
+                    <div class="number-control">
+                        <button type="button" class="num-btn" onclick="adjustValue('weight_kg', -1)">−</button>
+                        <input type="number" id="weight_kg" name="weight_kg" class="input-box centered" placeholder="18">
+                        <button type="button" class="num-btn" onclick="adjustValue('weight_kg', 1)">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <button type="submit" class="analyze-btn">
+                Analyze Prescription
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<div id="loaderOverlay" class="loader-overlay">
+    <div class="spinner"></div>
+    <p>Analyzing...</p>
+</div>
+
+{% endblock %}

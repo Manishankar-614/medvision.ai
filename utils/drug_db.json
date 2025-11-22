@@ -1,0 +1,722 @@
+{
+  "paracetamol": {
+    "generic_name": "Paracetamol",
+    "class": "Analgesic / Antipyretic",
+    "description": "First-line treatment for pain and fever.",
+    "usage": "Fever, headache, muscle pain, toothache.",
+    "side_effects": "Rare; liver damage in high doses.",
+    "warnings": "Max 4g/day. Do not combine with other paracetamol products.",
+    "pediatric": { "min_age_months": 2 }
+  },
+  "ibuprofen": {
+    "generic_name": "Ibuprofen",
+    "class": "NSAID",
+    "description": "Anti-inflammatory drug for pain and swelling.",
+    "usage": "Arthritis, period pain, fever, injury pain.",
+    "side_effects": "Stomach upset, acidity, kidney stress.",
+    "warnings": "Take with food. Avoid in asthma or ulcer patients.",
+    "pediatric": { "min_age_months": 6 }
+  },
+  "mefenamic acid": {
+    "generic_name": "Mefenamic Acid",
+    "class": "NSAID",
+    "description": "Used for moderate pain and menstrual cramps.",
+    "usage": "Menstrual pain, toothache, muscle pain.",
+    "side_effects": "Nausea, stomach pain, diarrhea.",
+    "warnings": "Do not use for more than 7 days.",
+    "pediatric": { "min_age_months": 6 }
+  },
+  "azithromycin": {
+    "generic_name": "Azithromycin",
+    "class": "Antibiotic (Macrolide)",
+    "description": "Broad-spectrum antibiotic for bacterial infections.",
+    "usage": "Throat, sinus, lung, and ear infections.",
+    "side_effects": "Diarrhea, nausea, stomach cramps.",
+    "warnings": "Finish full course. Watch for heart rhythm changes.",
+    "pediatric": { "min_age_months": 6 }
+  },
+  "amoxicillin": {
+    "generic_name": "Amoxicillin",
+    "class": "Antibiotic (Penicillin)",
+    "description": "Common antibiotic for bacterial infections.",
+    "usage": "Ear, throat, chest, and urinary infections.",
+    "side_effects": "Rash, diarrhea, nausea.",
+    "warnings": "Check for penicillin allergy.",
+    "pediatric": { "min_age_months": 0 }
+  },
+  "cefixime": {
+    "generic_name": "Cefixime",
+    "class": "Antibiotic (Cephalosporin)",
+    "description": "Potent antibiotic for resistant bacteria.",
+    "usage": "Typhoid, urinary tract, respiratory infections.",
+    "side_effects": "Loose stools, indigestion, dizziness.",
+    "warnings": "Complete the full course prescribed.",
+    "pediatric": { "min_age_months": 6 }
+  },
+  "cefpodoxime": {
+    "generic_name": "Cefpodoxime",
+    "class": "Antibiotic (Cephalosporin)",
+    "description": "Antibiotic for bacterial infections.",
+    "usage": "Bronchitis, pneumonia, UTI, skin infections.",
+    "side_effects": "Diarrhea, nausea, headache.",
+    "warnings": "Take with food to aid absorption.",
+    "pediatric": { "min_age_months": 2 }
+  },
+  "ciprofloxacin": {
+    "generic_name": "Ciprofloxacin",
+    "class": "Antibiotic (Fluoroquinolone)",
+    "description": "Antibiotic for severe bacterial infections.",
+    "usage": "UTI, chest infections, skin infections, diarrhea.",
+    "side_effects": "Nausea, tendon pain, photosensitivity.",
+    "warnings": "Avoid dairy/calcium. Drink plenty of water.",
+    "pediatric": { "min_age_months": 216 }
+  },
+  "levofloxacin": {
+    "generic_name": "Levofloxacin",
+    "class": "Antibiotic (Fluoroquinolone)",
+    "description": "Broad-spectrum antibiotic.",
+    "usage": "Pneumonia, sinus, kidney infections.",
+    "side_effects": "Insomnia, dizziness, tendonitis.",
+    "warnings": "Stop if tendon pain occurs. Avoid sun exposure.",
+    "pediatric": { "min_age_months": 216 }
+  },
+  "metronidazole": {
+    "generic_name": "Metronidazole",
+    "class": "Antibiotic / Antiprotozoal",
+    "description": "Treats anaerobic bacteria and parasites.",
+    "usage": "Stomach infections, dental infections, diarrhea.",
+    "side_effects": "Metallic taste, nausea, dark urine.",
+    "warnings": "Strictly NO ALCOHOL during treatment.",
+    "pediatric": { "min_age_months": 12 }
+  },
+  "cetirizine": {
+    "generic_name": "Cetirizine",
+    "class": "Antihistamine",
+    "description": "Relieves allergy symptoms.",
+    "usage": "Runny nose, sneezing, itching, watery eyes.",
+    "side_effects": "Drowsiness, dry mouth.",
+    "warnings": "May cause sleepiness; avoid driving.",
+    "pediatric": { "min_age_months": 6 }
+  },
+  "levocetirizine": {
+    "generic_name": "Levocetirizine",
+    "class": "Antihistamine",
+    "description": "Potent non-sedating allergy relief.",
+    "usage": "Allergic rhinitis, hives, itching.",
+    "side_effects": "Mild drowsiness, fatigue.",
+    "warnings": "Caution with kidney issues.",
+    "pediatric": { "min_age_months": 6 }
+  },
+  "montelukast": {
+    "generic_name": "Montelukast",
+    "class": "Leukotriene Receptor Antagonist",
+    "description": "Prevents asthma attacks and allergies.",
+    "usage": "Asthma maintenance, seasonal allergies.",
+    "side_effects": "Headache, stomach pain, mood changes.",
+    "warnings": "Not for sudden asthma attacks. Take in evening.",
+    "pediatric": { "min_age_months": 12 }
+  },
+  "pantoprazole": {
+    "generic_name": "Pantoprazole",
+    "class": "Proton Pump Inhibitor (PPI)",
+    "description": "Reduces stomach acid production.",
+    "usage": "Acidity, GERD, heartburn, ulcer prevention.",
+    "side_effects": "Headache, gas, diarrhea.",
+    "warnings": "Take on an empty stomach before food.",
+    "pediatric": { "min_age_months": 60 }
+  },
+  "omeprazole": {
+    "generic_name": "Omeprazole",
+    "class": "Proton Pump Inhibitor (PPI)",
+    "description": "Acid reducer for stomach issues.",
+    "usage": "Acid reflux, indigestion, ulcers.",
+    "side_effects": "Headache, nausea, stomach pain.",
+    "warnings": "Best taken 30 mins before breakfast.",
+    "pediatric": { "min_age_months": 12 }
+  },
+  "domperidone": {
+    "generic_name": "Domperidone",
+    "class": "Antiemetic",
+    "description": "Stops nausea and improves digestion.",
+    "usage": "Nausea, vomiting, bloating, fullness.",
+    "side_effects": "Dry mouth, headache.",
+    "warnings": "May affect heart rhythm in high doses.",
+    "pediatric": { "min_age_months": 12 }
+  },
+  "metformin": {
+    "generic_name": "Metformin",
+    "class": "Antidiabetic",
+    "description": "First-line medication for Type 2 Diabetes.",
+    "usage": "Control high blood sugar levels.",
+    "side_effects": "Nausea, stomach upset, metallic taste.",
+    "warnings": "Take with meals to reduce stomach upset.",
+    "pediatric": { "min_age_months": 120 }
+  },
+  "glimepiride": {
+    "generic_name": "Glimepiride",
+    "class": "Antidiabetic",
+    "description": "Stimulates insulin release.",
+    "usage": "Type 2 Diabetes management.",
+    "side_effects": "Low blood sugar (Hypoglycemia), weight gain.",
+    "warnings": "Monitor blood sugar; risk of hypoglycemia.",
+    "pediatric": { "min_age_months": 216 }
+  },
+  "amlodipine": {
+    "generic_name": "Amlodipine",
+    "class": "Calcium Channel Blocker",
+    "description": "Relaxes blood vessels to lower BP.",
+    "usage": "High blood pressure (Hypertension), angina.",
+    "side_effects": "Swollen ankles, headache, flushing.",
+    "warnings": "Do not stop suddenly.",
+    "pediatric": { "min_age_months": 72 }
+  },
+  "telmisartan": {
+    "generic_name": "Telmisartan",
+    "class": "ARB (BP Medicine)",
+    "description": "Controls high blood pressure.",
+    "usage": "Hypertension, heart failure, stroke prevention.",
+    "side_effects": "Dizziness, back pain, sinus congestion.",
+    "warnings": "Avoid in pregnancy.",
+    "pediatric": { "min_age_months": 216 }
+  },
+  "atorvastatin": {
+    "generic_name": "Atorvastatin",
+    "class": "Statin",
+    "description": "Lowers cholesterol levels.",
+    "usage": "High cholesterol, heart attack prevention.",
+    "side_effects": "Muscle pain, digestive issues.",
+    "warnings": "Report unexplained muscle pain immediately.",
+    "pediatric": { "min_age_months": 120 }
+  },
+  "salbutamol": {
+    "generic_name": "Salbutamol",
+    "class": "Bronchodilator",
+    "description": "Relieves breathing difficulty.",
+    "usage": "Asthma, COPD, wheezing, coughing.",
+    "side_effects": "Shaking (tremors), rapid heartbeat.",
+    "warnings": "Use as needed for attacks (inhaler).",
+    "pediatric": { "min_age_months": 0 }
+  },
+  "chlorpheniramine": {
+    "generic_name": "Chlorpheniramine",
+    "class": "Antihistamine",
+    "description": "Old-school allergy and cold medicine.",
+    "usage": "Cold, runny nose, sneezing, insect bites.",
+    "side_effects": "Sleepiness, dry mouth, blurred vision.",
+    "warnings": "Causes drowsiness; avoid driving.",
+    "pediatric": { "min_age_months": 24 }
+  },
+  "dextromethorphan": {
+    "generic_name": "Dextromethorphan",
+    "class": "Cough Suppressant",
+    "description": "Suppressant for dry coughs.",
+    "usage": "Dry, irritating cough without phlegm.",
+    "side_effects": "Dizziness, drowsiness.",
+    "warnings": "Do not use for wet/chesty coughs.",
+    "pediatric": { "min_age_months": 48 }
+  },
+  "ambroxol": {
+    "generic_name": "Ambroxol",
+    "class": "Mucolytic",
+    "description": "Thins mucus to help cough it out.",
+    "usage": "Chesty cough, bronchitis, asthma.",
+    "side_effects": "Nausea, indigestion.",
+    "warnings": "Take with water to help thin mucus.",
+    "pediatric": { "min_age_months": 24 }
+  },
+  "vitamin b12": {
+    "generic_name": "Cyanocobalamin",
+    "class": "Vitamin",
+    "description": "Essential for nerve and blood health.",
+    "usage": "Nerve pain, anemia, weakness.",
+    "side_effects": "Rare; injection site pain.",
+    "warnings": "Safe for most; essential for vegetarians.",
+    "pediatric": { "min_age_months": 0 }
+  },
+  "calcium": {
+    "generic_name": "Calcium",
+    "class": "Mineral Supplement",
+    "description": "Essential for bone strength.",
+    "usage": "Bone health, osteoporosis, pregnancy.",
+    "side_effects": "Constipation, gas.",
+    "warnings": "Drink plenty of water.",
+    "pediatric": { "min_age_months": 0 }
+  },
+  "iron": {
+    "generic_name": "Ferrous Ascorbate/Sulfate",
+    "class": "Mineral Supplement",
+    "description": "Treats anemia and low blood count.",
+    "usage": "Iron deficiency anemia, pregnancy.",
+    "side_effects": "Black stools, constipation, stomach upset.",
+    "warnings": "Keep away from children (overdose risk).",
+    "pediatric": { "min_age_months": 6 }
+  },
+  "dolo": {
+    "generic_name": "Paracetamol",
+    "class": "Analgesic / Antipyretic",
+    "description": "Brand of Paracetamol for pain/fever.",
+    "usage": "Fever, body ache.",
+    "side_effects": "Safe in recommended doses.",
+    "warnings": "Max 4g per day.",
+    "pediatric": { "min_age_months": 2 }
+  },
+  "crocin": {
+    "generic_name": "Paracetamol",
+    "class": "Analgesic / Antipyretic",
+    "description": "Brand of Paracetamol.",
+    "usage": "Fever, headache.",
+    "side_effects": "Safe in recommended doses.",
+    "warnings": "Max 4g per day.",
+    "pediatric": { "min_age_months": 2 }
+  },
+  "calpol": {
+    "generic_name": "Paracetamol",
+    "class": "Analgesic / Antipyretic",
+    "description": "Pediatric brand of Paracetamol.",
+    "usage": "Fever, pain in children.",
+    "side_effects": "Rare.",
+    "warnings": "Check concentration (drops vs syrup).",
+    "pediatric": { "min_age_months": 1 }
+  },
+  "meftal": {
+    "generic_name": "Mefenamic Acid",
+    "class": "NSAID",
+    "description": "Brand of Mefenamic Acid.",
+    "usage": "Fever, pain, cramps.",
+    "side_effects": "Stomach upset.",
+    "warnings": "Take with food.",
+    "pediatric": { "min_age_months": 6 }
+  },
+  "brufen": {
+    "generic_name": "Ibuprofen",
+    "class": "NSAID",
+    "description": "Brand of Ibuprofen.",
+    "usage": "Pain, inflammation, fever.",
+    "side_effects": "Acidity.",
+    "warnings": "Take with food.",
+    "pediatric": { "min_age_months": 6 }
+  },
+  "azee": {
+    "generic_name": "Azithromycin",
+    "class": "Antibiotic",
+    "description": "Brand of Azithromycin.",
+    "usage": "Throat, chest infections.",
+    "side_effects": "Diarrhea.",
+    "warnings": "Finish course.",
+    "pediatric": { "min_age_months": 6 }
+  },
+  "augmentin": {
+    "generic_name": "Amoxicillin + Clavulanic Acid",
+    "class": "Antibiotic",
+    "description": "Strong antibiotic for bacterial infections.",
+    "usage": "Severe infections (ear, chest, urinary).",
+    "side_effects": "Diarrhea, thrush.",
+    "warnings": "Take with food to reduce stomach upset.",
+    "pediatric": { "min_age_months": 3 }
+  },
+  "allegra": {
+    "generic_name": "Fexofenadine",
+    "class": "Antihistamine",
+    "description": "Non-drowsy allergy relief.",
+    "usage": "Hay fever, skin allergies.",
+    "side_effects": "Headache.",
+    "warnings": "Do not take with fruit juice.",
+    "pediatric": { "min_age_months": 24 }
+  },
+  "benadryl": {
+    "generic_name": "Diphenhydramine",
+    "class": "Cough/Allergy",
+    "description": "Brand for allergy and cough.",
+    "usage": "Cough, cold, allergy.",
+    "side_effects": "Drowsiness.",
+    "warnings": "May cause sleepiness.",
+    "pediatric": { "min_age_months": 24 }
+  },
+  "pan-d": {
+    "generic_name": "Pantoprazole + Domperidone",
+    "class": "Antacid/Antiemetic",
+    "description": "Combination for acidity and nausea.",
+    "usage": "GERD, acidity with nausea.",
+    "side_effects": "Dry mouth.",
+    "warnings": "Take empty stomach.",
+    "pediatric": { "min_age_months": 144 }
+  },
+  "pantocid": {
+    "generic_name": "Pantoprazole",
+    "class": "PPI",
+    "description": "Brand of Pantoprazole.",
+    "usage": "Acidity, heartburn.",
+    "side_effects": "Headache.",
+    "warnings": "Take empty stomach.",
+    "pediatric": { "min_age_months": 60 }
+  },
+  "omez": {
+    "generic_name": "Omeprazole",
+    "class": "PPI",
+    "description": "Brand of Omeprazole.",
+    "usage": "Acidity, ulcers.",
+    "side_effects": "Nausea.",
+    "warnings": "Take empty stomach.",
+    "pediatric": { "min_age_months": 12 }
+  },
+  "gelusil": {
+    "generic_name": "Antacid Syrup",
+    "class": "Antacid",
+    "description": "Neutralizes stomach acid.",
+    "usage": "Heartburn, indigestion.",
+    "side_effects": "Loose stools.",
+    "warnings": "Shake well before use.",
+    "pediatric": { "min_age_months": 24 }
+  },
+  "zincovit": {
+    "generic_name": "Multivitamin + Zinc",
+    "class": "Supplement",
+    "description": "Immunity booster supplement.",
+    "usage": "Weakness, immunity, recovery.",
+    "side_effects": "Nausea if empty stomach.",
+    "warnings": "Safe supplement.",
+    "pediatric": { "min_age_months": 12 }
+  },
+  "neurobion": {
+    "generic_name": "Vitamin B Complex",
+    "class": "Vitamin",
+    "description": "B1, B6, B12 supplement.",
+    "usage": "Nerve health, pain, tingling.",
+    "side_effects": "Rare.",
+    "warnings": "Safe.",
+    "pediatric": { "min_age_months": 12 }
+  },
+  "limcee": {
+    "generic_name": "Vitamin C",
+    "class": "Vitamin",
+    "description": "Chewable Vitamin C.",
+    "usage": "Immunity, skin health.",
+    "side_effects": "Heartburn if too much.",
+    "warnings": "Chewable.",
+    "pediatric": { "min_age_months": 24 }
+  },
+  "ors": {
+    "generic_name": "Oral Rehydration Salts",
+    "class": "Electrolyte",
+    "description": "Restores body fluids.",
+    "usage": "Dehydration, diarrhea.",
+    "side_effects": "None.",
+    "warnings": "Mix in correct water quantity.",
+    "pediatric": { "min_age_months": 0 }
+  },
+  "thyroxine": {
+    "generic_name": "Levothyroxine",
+    "class": "Thyroid Hormone",
+    "description": "Thyroid replacement therapy.",
+    "usage": "Hypothyroidism.",
+    "side_effects": "Palpitations if dose high.",
+    "warnings": "Take first thing in morning empty stomach.",
+    "pediatric": { "min_age_months": 0 }
+  },
+  "ecosprin": {
+    "generic_name": "Aspirin",
+    "class": "Blood Thinner",
+    "description": "Low dose aspirin.",
+    "usage": "Heart attack/stroke prevention.",
+    "side_effects": "Bleeding risk, acidity.",
+    "warnings": "Not for children (Reye's syndrome risk).",
+    "pediatric": { "min_age_months": 216 }
+  },
+  "cyclopam": {
+    "generic_name": "Dicyclomine + Paracetamol",
+    "class": "Antispasmodic",
+    "description": "Relieves stomach cramps.",
+    "usage": "Stomach pain, menstrual cramps.",
+    "side_effects": "Dry mouth, drowsiness.",
+    "warnings": "Avoid driving.",
+    "pediatric": { "min_age_months": 60 }
+  },
+  "rantac": {
+    "generic_name": "Ranitidine",
+    "class": "H2 Blocker",
+    "description": "Reduces stomach acid.",
+    "usage": "Acidity, heartburn.",
+    "side_effects": "Headache.",
+    "warnings": "Usually safe.",
+    "pediatric": { "min_age_months": 12 }
+  },
+  "perinorm": {
+    "generic_name": "Metoclopramide",
+    "class": "Antiemetic",
+    "description": "Stops vomiting.",
+    "usage": "Nausea, vomiting.",
+    "side_effects": "Drowsiness, muscle spasms.",
+    "warnings": "Consult doctor for long use.",
+    "pediatric": { "min_age_months": 240 }
+  },
+  "glycomet": {
+    "generic_name": "Metformin",
+    "class": "Antidiabetic",
+    "description": "Brand of Metformin.",
+    "usage": "Type 2 Diabetes.",
+    "side_effects": "Stomach upset.",
+    "warnings": "Take with food.",
+    "pediatric": { "min_age_months": 120 }
+  },
+  "vertin": {
+    "generic_name": "Betahistine",
+    "class": "Anti-vertigo",
+    "description": "Treats balance disorders.",
+    "usage": "Vertigo, tinnitus.",
+    "side_effects": "Headache, mild nausea.",
+    "warnings": "Take with food.",
+    "pediatric": { "min_age_months": 216 }
+  },
+  "betadine": {
+    "generic_name": "Povidone Iodine",
+    "class": "Antiseptic",
+    "description": "Disinfectant for wounds.",
+    "usage": "Cuts, burns, wounds.",
+    "side_effects": "Skin irritation.",
+    "warnings": "External use only.",
+    "pediatric": { "min_age_months": 0 }
+  },
+  "doxycycline": {
+    "generic_name": "Doxycycline",
+    "class": "Antibiotic (Tetracycline)",
+    "description": "Treats bacterial infections and acne.",
+    "usage": "Acne, chest infections, STI prevention.",
+    "side_effects": "Sensitivity to sunlight, nausea.",
+    "warnings": "Do not lie down immediately after taking. Avoid dairy.",
+    "pediatric": { "min_age_months": 96 }
+  },
+  "ofloxacin": {
+    "generic_name": "Ofloxacin",
+    "class": "Antibiotic (Fluoroquinolone)",
+    "description": "Treats bacterial infections.",
+    "usage": "Typhoid, urinary tract infections, diarrhea.",
+    "side_effects": "Nausea, headache, insomnia.",
+    "warnings": "Risk of tendon damage. Drink water.",
+    "pediatric": { "min_age_months": 216 }
+  },
+  "clarithromycin": {
+    "generic_name": "Clarithromycin",
+    "class": "Antibiotic (Macrolide)",
+    "description": "Antibiotic for H. pylori and respiratory issues.",
+    "usage": "Stomach ulcers (H. pylori), throat infections.",
+    "side_effects": "Bitter taste, stomach upset.",
+    "warnings": "interacts with many other drugs.",
+    "pediatric": { "min_age_months": 6 }
+  },
+  "fluconazole": {
+    "generic_name": "Fluconazole",
+    "class": "Antifungal",
+    "description": "Oral medication for fungal infections.",
+    "usage": "Yeast infections, thrush, ringworm.",
+    "side_effects": "Nausea, headache.",
+    "warnings": "Watch for liver signs (yellow eyes).",
+    "pediatric": { "min_age_months": 6 }
+  },
+  "itraconazole": {
+    "generic_name": "Itraconazole",
+    "class": "Antifungal",
+    "description": "Strong antifungal for skin and nails.",
+    "usage": "Fungal nail infections, severe skin fungus.",
+    "side_effects": "Nausea, bloating.",
+    "warnings": "Take with a full meal for absorption.",
+    "pediatric": { "min_age_months": 216 }
+  },
+  "clotrimazole": {
+    "generic_name": "Clotrimazole",
+    "class": "Antifungal (Topical)",
+    "description": "Cream/dusting powder for skin fungus.",
+    "usage": "Ringworm, athlete's foot, jock itch.",
+    "side_effects": "Mild skin irritation.",
+    "warnings": "External use only.",
+    "pediatric": { "min_age_months": 0 }
+  },
+  "prednisolone": {
+    "generic_name": "Prednisolone",
+    "class": "Corticosteroid",
+    "description": "Reduces severe inflammation.",
+    "usage": "Severe allergies, asthma, arthritis.",
+    "side_effects": "Weight gain, mood swings, insomnia.",
+    "warnings": "Do not stop suddenly; dosage must be tapered.",
+    "pediatric": { "min_age_months": 0 }
+  },
+  "dexamethasone": {
+    "generic_name": "Dexamethasone",
+    "class": "Corticosteroid",
+    "description": "Potent steroid for inflammation.",
+    "usage": "Severe swelling, breathing issues.",
+    "side_effects": "Increased blood sugar, swelling.",
+    "warnings": "Long term use weakens bones.",
+    "pediatric": { "min_age_months": 0 }
+  },
+  "budesonide": {
+    "generic_name": "Budesonide",
+    "class": "Inhaled Corticosteroid",
+    "description": "Prevents asthma attacks.",
+    "usage": "Asthma maintenance, COPD.",
+    "side_effects": "Throat irritation, oral thrush.",
+    "warnings": "Rinse mouth with water after inhaling.",
+    "pediatric": { "min_age_months": 12 }
+  },
+  "levosalbutamol": {
+    "generic_name": "Levosalbutamol",
+    "class": "Bronchodilator",
+    "description": "Relieves bronchospasm.",
+    "usage": "Asthma, chronic bronchitis.",
+    "side_effects": "Palpitations, tremors.",
+    "warnings": "Use inhaler technique correctly.",
+    "pediatric": { "min_age_months": 24 }
+  },
+  "losartan": {
+    "generic_name": "Losartan",
+    "class": "Antihypertensive (ARB)",
+    "description": "Relaxes blood vessels.",
+    "usage": "High blood pressure, kidney protection.",
+    "side_effects": "Dizziness, back pain.",
+    "warnings": "Avoid potassium supplements.",
+    "pediatric": { "min_age_months": 72 }
+  },
+  "rosuvastatin": {
+    "generic_name": "Rosuvastatin",
+    "class": "Statin",
+    "description": "Potent cholesterol-lowering drug.",
+    "usage": "High cholesterol, heart protection.",
+    "side_effects": "Muscle pain, weakness.",
+    "warnings": "Report muscle pain immediately.",
+    "pediatric": { "min_age_months": 96 }
+  },
+  "sitagliptin": {
+    "generic_name": "Sitagliptin",
+    "class": "Antidiabetic (DPP-4)",
+    "description": "Regulates blood sugar levels.",
+    "usage": "Type 2 Diabetes.",
+    "side_effects": "Runny nose, sore throat.",
+    "warnings": "Watch for signs of pancreatitis.",
+    "pediatric": { "min_age_months": 216 }
+  },
+  "cholecalciferol": {
+    "generic_name": "Vitamin D3",
+    "class": "Vitamin",
+    "description": "Essential for bone health.",
+    "usage": "Vitamin D deficiency, weak bones.",
+    "side_effects": "None in standard doses.",
+    "warnings": "Fat-soluble; do not overdose.",
+    "pediatric": { "min_age_months": 0 }
+  },
+  "pregabalin": {
+    "generic_name": "Pregabalin",
+    "class": "Neuropathic Pain Agent",
+    "description": "Treats damaged nerve pain.",
+    "usage": "Diabetic neuropathy, fibromyalgia.",
+    "side_effects": "Dizziness, sleepiness, weight gain.",
+    "warnings": "Causes drowsiness; risk of dependence.",
+    "pediatric": { "min_age_months": 216 }
+  },
+  "tramadol": {
+    "generic_name": "Tramadol",
+    "class": "Opioid Analgesic",
+    "description": "Strong painkiller.",
+    "usage": "Moderate to severe pain.",
+    "side_effects": "Nausea, dizziness, constipation.",
+    "warnings": "Habit-forming. Strictly prescribed use only.",
+    "pediatric": { "min_age_months": 144 }
+  },
+  "rabeprazole": {
+    "generic_name": "Rabeprazole",
+    "class": "PPI",
+    "description": "Fast-acting acid reducer.",
+    "usage": "GERD, acidity, ulcers.",
+    "side_effects": "Headache, stomach pain.",
+    "warnings": "Take 30 mins before food.",
+    "pediatric": { "min_age_months": 144 }
+  },
+  "mometasone": {
+    "generic_name": "Mometasone",
+    "class": "Topical Steroid",
+    "description": "Cream for skin allergies.",
+    "usage": "Eczema, psoriasis, rash.",
+    "side_effects": "Skin thinning if used too long.",
+    "warnings": "External use only.",
+    "pediatric": { "min_age_months": 24 }
+  },
+  "permethrin": {
+    "generic_name": "Permethrin",
+    "class": "Anti-parasitic",
+    "description": "Treats scabies and lice.",
+    "usage": "Scabies, head lice.",
+    "side_effects": "Skin itching, burning.",
+    "warnings": "Apply neck down for scabies.",
+    "pediatric": { "min_age_months": 2 }
+  },
+  "loperamide": {
+    "generic_name": "Loperamide",
+    "class": "Antidiarrheal",
+    "description": "Slows down gut movement.",
+    "usage": "Acute diarrhea.",
+    "side_effects": "Constipation, cramps.",
+    "warnings": "Do not use for dysentery (blood in stool).",
+    "pediatric": { "min_age_months": 48 }
+  },
+  "ondansetron": {
+    "generic_name": "Ondansetron",
+    "class": "Antiemetic",
+    "description": "Prevents vomiting.",
+    "usage": "Nausea, vomiting (viral or chemo).",
+    "side_effects": "Headache, constipation.",
+    "warnings": "Generally safe.",
+    "pediatric": { "min_age_months": 6 }
+  },
+  "fexofenadine": {
+    "generic_name": "Fexofenadine",
+    "class": "Antihistamine",
+    "description": "Non-drowsy allergy relief.",
+    "usage": "Seasonal allergies, skin hives.",
+    "side_effects": "Headache.",
+    "warnings": "Do not take with fruit juices.",
+    "pediatric": { "min_age_months": 6 }
+  },
+  "ursocol": {
+    "generic_name": "Ursodeoxycholic Acid",
+    "class": "Bile Acid",
+    "description": "Dissolves gallstones.",
+    "usage": "Gallstones, liver support.",
+    "side_effects": "Diarrhea, back pain.",
+    "warnings": "Takes months to work.",
+    "pediatric": { "min_age_months": 216 }
+  },
+  "asthalin": {
+    "generic_name": "Salbutamol",
+    "class": "Bronchodilator",
+    "description": "Inhaler for breathing issues.",
+    "usage": "Acute asthma attack.",
+    "side_effects": "Shaking hands.",
+    "warnings": "Rescue inhaler only.",
+    "pediatric": { "min_age_months": 0 }
+  },
+  "betnovate-c": {
+    "generic_name": "Betamethasone + Clioquinol",
+    "class": "Steroid + Antibacterial",
+    "description": "Cream for infected skin conditions.",
+    "usage": "Eczema with infection.",
+    "side_effects": "Skin irritation.",
+    "warnings": "External use only.",
+    "pediatric": { "min_age_months": 12 }
+  },
+  "volini": {
+    "generic_name": "Diclofenac Gel",
+    "class": "Topical Analgesic",
+    "description": "Pain relief spray/gel.",
+    "usage": "Muscle pain, sprains.",
+    "side_effects": "Skin redness.",
+    "warnings": "Do not apply on open wounds.",
+    "pediatric": { "min_age_months": 24 }
+  },
+  "shelcal": {
+    "generic_name": "Calcium + Vit D3",
+    "class": "Supplement",
+    "description": "Calcium supplement.",
+    "usage": "Weak bones, pregnancy.",
+    "side_effects": "Gas, constipation.",
+    "warnings": "Drink water.",
+    "pediatric": { "min_age_months": 12 }
+  }
+}

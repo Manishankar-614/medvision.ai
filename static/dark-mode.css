@@ -1,0 +1,65 @@
+/* =========================================
+   DARK MODE - CYBER MEDICAL THEME
+========================================= */
+body.dark-mode {
+    background: linear-gradient(-45deg, #050a14, #0a192f, #0f2645, #050a14) !important;
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    color: #e2e8f0 !important;
+}
+body.dark-mode ::-webkit-scrollbar-track { background: #0b1624; }
+body.dark-mode ::-webkit-scrollbar-thumb { background: #1e40af; }
+
+/* Upload Card */
+body.dark-mode .upload-card {
+    background: rgba(15, 23, 42, 0.6) !important;
+    border: 1px solid rgba(56, 189, 248, 0.2) !important;
+    box-shadow: 0 0 40px rgba(56, 189, 248, 0.1) !important;
+}
+body.dark-mode .upload-card h2, body.dark-mode .about-hero h1, body.dark-mode .page-heading {
+    background: linear-gradient(135deg, #6ea8fe 0%, #a3cfbb 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    text-shadow: 0 0 20px rgba(56, 189, 248, 0.2);
+}
+body.dark-mode .drop-area { background: rgba(30, 41, 59, 0.5) !important; border-color: #38bdf8 !important; color: #38bdf8 !important; }
+
+/* Sidebar & Nav */
+body.dark-mode .sidebar { background: #020617 !important; border-right: 1px solid #1e293b; }
+body.dark-mode .navbar { background: rgba(2, 6, 23, 0.8) !important; border-bottom: 1px solid #1e293b; }
+
+/* Inputs */
+body.dark-mode .number-control { background: #0f172a; border-color: #334155; }
+body.dark-mode .num-btn { background: #1e293b; color: #38bdf8; }
+body.dark-mode .num-btn:hover { background: #38bdf8; color: #0f172a; }
+body.dark-mode .input-wrapper label { color: #94a3b8; }
+body.dark-mode .input-box.centered { color: white !important; }
+
+/* Cards */
+body.dark-mode .result-card, body.dark-mode .history-card, body.dark-mode .about-card, body.dark-mode .feature-item, body.dark-mode .doctor-card {
+    background: #1e293b !important; border: 1px solid #334155 !important; color: #e2e8f0 !important; box-shadow: 0 4px 20px rgba(0,0,0,0.2) !important;
+}
+body.dark-mode .medicine-card { background: #0f172a !important; border-color: #334155 !important; }
+body.dark-mode .med-name { color: #e2e8f0 !important; }
+body.dark-mode .med-details { background: #1e293b !important; color: #cbd5e1; }
+body.dark-mode .medicine-card:hover { border-color: #38bdf8 !important; box-shadow: 0 0 15px rgba(56, 189, 248, 0.2) !important; }
+
+/* Interaction High Contrast */
+body.dark-mode .interaction-box.severity-high { background: rgba(220, 53, 69, 0.15) !important; border-left-color: #ff4d4d !important; color: #ffcccc !important; }
+body.dark-mode .interaction-box.severity-moderate { background: rgba(255, 193, 7, 0.15) !important; border-left-color: #ffca2c !important; color: #fff3cd !important; }
+body.dark-mode .interaction-box.severity-low { background: rgba(25, 135, 84, 0.15) !important; border-left-color: #2ecc71 !important; color: #d1e7dd !important; }
+
+/* About Page */
+body.dark-mode .mission-card { border-top-color: #38bdf8 !important; }
+body.dark-mode .tech-badge { background: rgba(56, 189, 248, 0.1); color: #7dd3fc; border-color: rgba(56, 189, 248, 0.3); }
+body.dark-mode .disclaimer-box { background: rgba(255, 193, 7, 0.15); border-color: rgba(255, 193, 7, 0.2); color: #ffda6a; }
+body.dark-mode .disclaimer-box h3 { color: #ffc107; }
+
+/* Doctor Cards */
+body.dark-mode .doctor-card:hover { border-color: #38bdf8 !important; box-shadow: 0 0 25px rgba(56, 189, 248, 0.15) !important; }
+body.dark-mode .doc-img { border-color: #334155 !important; }
+body.dark-mode .doc-info h3 { color: #e2e8f0 !important; }
+body.dark-mode .specialty { color: #38bdf8 !important; }
+body.dark-mode .experience { color: #94a3b8 !important; }
+body.dark-mode .book-btn { background: #38bdf8 !important; color: #0f172a !important; }
+body.dark-mode .book-btn:hover { background: #7dd3fc !important; }

@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="history-header-container">
+    <h2 class="page-heading">Analysis History</h2>
+    
+    <a href="/clear_history" class="clear-all-btn" onclick="return confirm('Are you sure you want to permanently delete all history?');">
+        <span class="icon">🗑️</span> Clear All
+    </a>
+</div>
+
+<div class="history-grid">
+    {% for item in history %}
+    <div class="history-card fade-in">
+        
+        <img src="/{{ item[1].replace('\\', '/') }}" 
+             class="thumb" 
+             onerror="this.src='/static/icons/info.svg'">
+
+        <div class="hist-info">
+            <p><b>Date:</b> {{ item[7] }}</p>
+            <p><b>Age:</b> {{ item[5] if item[5] else 'N/A' }}</p>
+            <p><b>Weight:</b> {{ item[6] if item[6] else 'N/A' }}</p>
+        </div>
+
+        <a href="/delete/{{ item[0] }}" class="del-btn">Delete</a>
+    </div>
+    {% endfor %}
+</div>
+
+{% endblock %}

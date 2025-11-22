@@ -1,0 +1,126 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="consult-wrapper fade-in">
+    <div class="history-header-container">
+        <h2 class="page-heading">Consult Top Doctors</h2>
+        <p style="color: #666;">Verified specialists near you.</p>
+    </div>
+
+    <div class="doctor-grid">
+        {% for doc in doctors %}
+        <div class="doctor-card">
+            <div class="doc-img-wrapper">
+                <img src="{{ doc.img }}" alt="{{ doc.name }}" class="doc-img">
+                <div class="doc-badges">
+                    <span class="rating-badge">⭐ {{ doc.rating }}</span>
+                </div>
+            </div>
+            
+            <div class="doc-info">
+                <div class="doc-header">
+                    <h3>{{ doc.name }}</h3>
+                    <span class="verified-badge">✓ Verified</span>
+                </div>
+                <p class="specialty">{{ doc.specialty }} <span style="color:#ccc">|</span> <small>{{ doc.qualification }}</small></p>
+                
+                <div class="doc-details-grid">
+                    <p><strong>Exp:</strong> {{ doc.experience }}</p>
+                    <p><strong>Fee:</strong> {{ doc.fee }}</p>
+                    <p class="full-width"><strong>🗣️ Speaks:</strong> {{ doc.languages }}</p>
+                    <p class="full-width"><strong>🏥 {{ doc.clinic_name }}:</strong> <br><span class="address-text">{{ doc.clinic_address }}</span></p>
+                </div>
+
+                <div class="doc-actions">
+                    <a href="tel:{{ doc.contact }}" class="contact-btn">
+                        📞 Call Clinic
+                    </a>
+                    <button class="book-btn" onclick="alert('Booking confirmed for {{ doc.name }}. Clinic will contact you shortly.')">
+                        📅 Book Visit
+                    </button>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+<style>
+    /* --- CARD STYLING --- */
+    .doctor-card {
+        display: flex;
+        flex-direction: column;
+        background: white;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        transition: transform 0.2s;
+        border: 1px solid #eee;
+    }
+    .doctor-card:hover { transform: translateY(-5px); }
+    
+    .doc-info { padding: 15px; }
+    
+    .doc-header { display: flex; justify-content: space-between; align-items: center; }
+    .doc-header h3 { margin: 0; font-size: 1.1rem; color: #333; }
+    
+    .verified-badge { background: #e3f2fd; color: #0d6efd; padding: 2px 8px; border-radius: 10px; font-size: 0.75rem; font-weight: bold; }
+    
+    .specialty { color: #0d6efd; font-weight: 500; font-size: 0.9rem; margin-bottom: 10px; }
+
+    /* --- DETAILS BOX (The part that was breaking) --- */
+    .doc-details-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        font-size: 0.85rem;
+        margin: 15px 0;
+        background: #f8f9fa; /* Default Light Mode Background */
+        padding: 12px;
+        border-radius: 8px;
+        color: #333; /* Force Dark Text in Light Mode */
+    }
+    
+    .doc-details-grid p { margin: 0; padding: 2px 0; }
+    .full-width { grid-column: span 2; }
+    .address-text { font-size: 0.85em; color: #666; }
+    
+    .doc-actions { display: flex; gap: 10px; margin-top: auto; }
+    .contact-btn { flex: 1; text-align: center; padding: 8px; border: 1px solid #0d6efd; color: #0d6efd; border-radius: 6px; text-decoration: none; font-size: 0.9rem; transition: 0.2s; }
+    .contact-btn:hover { background: #e3f2fd; }
+    
+    .book-btn { flex: 1; background: #0d6efd; color: white; border: none; padding: 8px; border-radius: 6px; cursor: pointer; font-size: 0.9rem; transition: 0.2s;}
+    .book-btn:hover { background: #0b5ed7; }
+
+    /* --- DARK MODE OVERRIDES --- */
+    /* This block runs when body has the 'dark-mode' class */
+    body.dark-mode .doctor-card {
+        background: #1e1e1e;
+        border-color: #333;
+    }
+
+    body.dark-mode .doc-header h3 {
+        color: #fff;
+    }
+
+    body.dark-mode .doc-details-grid {
+        background: #2d2d2d; /* Dark Grey Background */
+        color: #e0e0e0;      /* Light Text */
+        border: 1px solid #444;
+    }
+
+    body.dark-mode .address-text {
+        color: #aaa;
+    }
+    
+    body.dark-mode .contact-btn {
+        border-color: #4dabf7;
+        color: #4dabf7;
+    }
+    
+    body.dark-mode .contact-btn:hover {
+        background: rgba(13, 110, 253, 0.2);
+    }
+</style>
+
+{% endblock %}

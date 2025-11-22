@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="chat-container fade-in">
+    <div class="chat-header">
+        <h2>🤖 MedVision Assistant</h2>
+        <p>Describe your symptoms or enter a disease name.</p>
+    </div>
+
+    <div class="chat-box" id="chatBox">
+        <!-- Initial Message -->
+        <div class="message bot-msg">
+            <div class="msg-bubble">
+                Hello! I am MedVision AI. Tell me what you are feeling (e.g., "Fever", "Headache", "Acidity"), and I will suggest common medications from my database.
+            </div>
+        </div>
+    </div>
+
+    <div class="chat-input-area">
+        <input type="text" id="userMsg" placeholder="Type symptoms here..." onkeypress="handleEnter(event)">
+        <button onclick="sendMessage()">➤</button>
+    </div>
+</div>
+
+<!-- Chat Specific CSS -->
+<link rel="stylesheet" href="/static/chat.css">
+<script src="/static/chat.js"></script>
+
+{% endblock %}

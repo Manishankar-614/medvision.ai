@@ -1,0 +1,1202 @@
+{
+    "paracetamol-ibuprofen": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "paracetamol-mefenamic acid": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "paracetamol-azithromycin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "paracetamol-amoxicillin": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "paracetamol-cefixime": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "paracetamol-cefpodoxime": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "paracetamol-doxycycline": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "paracetamol-ciprofloxacin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "paracetamol-levofloxacin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "paracetamol-metronidazole": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "paracetamol-tinidazole": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "paracetamol-cetirizine": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "paracetamol-loratadine": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "paracetamol-montelukast": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "paracetamol-pantoprazole": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "paracetamol-rabeprazole": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "paracetamol-omeprazole": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "paracetamol-metformin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "paracetamol-glimepiride": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "paracetamol-losartan": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "paracetamol-amlodipine": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "paracetamol-telmisartan": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "paracetamol-atorvastatin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "paracetamol-rosuvastatin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "paracetamol-simvastatin": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "paracetamol-salbutamol": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "paracetamol-levosalbutamol": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "paracetamol-budesonide": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "paracetamol-formoterol": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "paracetamol-fluticasone": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "paracetamol-tiotropium": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "paracetamol-chlorpheniramine": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "paracetamol-dextromethorphan": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "ibuprofen-mefenamic acid": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "ibuprofen-azithromycin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "ibuprofen-amoxicillin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "ibuprofen-cefixime": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "ibuprofen-cefpodoxime": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "ibuprofen-doxycycline": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "ibuprofen-ciprofloxacin": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "ibuprofen-levofloxacin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "ibuprofen-metronidazole": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "ibuprofen-tinidazole": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "ibuprofen-cetirizine": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "ibuprofen-loratadine": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "ibuprofen-montelukast": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "ibuprofen-pantoprazole": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "ibuprofen-rabeprazole": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "ibuprofen-omeprazole": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "ibuprofen-metformin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "ibuprofen-glimepiride": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "ibuprofen-losartan": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "ibuprofen-amlodipine": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "ibuprofen-telmisartan": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "ibuprofen-atorvastatin": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "ibuprofen-rosuvastatin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "ibuprofen-simvastatin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "ibuprofen-salbutamol": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "ibuprofen-levosalbutamol": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "ibuprofen-budesonide": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "ibuprofen-formoterol": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "ibuprofen-fluticasone": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "ibuprofen-tiotropium": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "ibuprofen-chlorpheniramine": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "ibuprofen-dextromethorphan": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "mefenamic acid-azithromycin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "mefenamic acid-amoxicillin": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "mefenamic acid-cefixime": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "mefenamic acid-cefpodoxime": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "mefenamic acid-doxycycline": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "mefenamic acid-ciprofloxacin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "mefenamic acid-levofloxacin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "mefenamic acid-metronidazole": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "mefenamic acid-tinidazole": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "mefenamic acid-cetirizine": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "mefenamic acid-loratadine": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "mefenamic acid-montelukast": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "mefenamic acid-pantoprazole": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "mefenamic acid-rabeprazole": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "mefenamic acid-omeprazole": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "mefenamic acid-metformin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "mefenamic acid-glimepiride": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "mefenamic acid-losartan": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "mefenamic acid-amlodipine": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "mefenamic acid-telmisartan": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "mefenamic acid-atorvastatin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "mefenamic acid-rosuvastatin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "mefenamic acid-simvastatin": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "mefenamic acid-salbutamol": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "mefenamic acid-levosalbutamol": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "mefenamic acid-budesonide": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "mefenamic acid-formoterol": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "mefenamic acid-fluticasone": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "mefenamic acid-tiotropium": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "mefenamic acid-chlorpheniramine": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "mefenamic acid-dextromethorphan": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "azithromycin-amoxicillin": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "azithromycin-cefixime": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "azithromycin-cefpodoxime": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "azithromycin-doxycycline": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "azithromycin-ciprofloxacin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "azithromycin-levofloxacin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "azithromycin-metronidazole": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "azithromycin-tinidazole": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "azithromycin-cetirizine": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "azithromycin-loratadine": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "azithromycin-montelukast": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "azithromycin-pantoprazole": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "azithromycin-rabeprazole": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "azithromycin-omeprazole": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "azithromycin-metformin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "azithromycin-glimepiride": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "azithromycin-losartan": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "azithromycin-amlodipine": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "azithromycin-telmisartan": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "azithromycin-atorvastatin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "azithromycin-rosuvastatin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "azithromycin-simvastatin": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "azithromycin-salbutamol": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "azithromycin-levosalbutamol": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "azithromycin-budesonide": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "azithromycin-formoterol": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "azithromycin-fluticasone": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "azithromycin-tiotropium": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "azithromycin-chlorpheniramine": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "azithromycin-dextromethorphan": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "amoxicillin-cefixime": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "amoxicillin-cefpodoxime": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "amoxicillin-doxycycline": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "amoxicillin-ciprofloxacin": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "amoxicillin-levofloxacin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "amoxicillin-metronidazole": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "amoxicillin-tinidazole": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "amoxicillin-cetirizine": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "amoxicillin-loratadine": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "amoxicillin-montelukast": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "amoxicillin-pantoprazole": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "amoxicillin-rabeprazole": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "amoxicillin-omeprazole": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "amoxicillin-metformin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "amoxicillin-glimepiride": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "amoxicillin-losartan": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "amoxicillin-amlodipine": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "amoxicillin-telmisartan": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "amoxicillin-atorvastatin": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "amoxicillin-rosuvastatin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "amoxicillin-simvastatin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "amoxicillin-salbutamol": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "amoxicillin-levosalbutamol": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "amoxicillin-budesonide": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "amoxicillin-formoterol": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "amoxicillin-fluticasone": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "amoxicillin-tiotropium": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "amoxicillin-chlorpheniramine": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "amoxicillin-dextromethorphan": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "cefixime-cefpodoxime": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "cefixime-doxycycline": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "cefixime-ciprofloxacin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "cefixime-levofloxacin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "cefixime-metronidazole": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "cefixime-tinidazole": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "cefixime-cetirizine": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "cefixime-loratadine": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "cefixime-montelukast": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "cefixime-pantoprazole": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "cefixime-rabeprazole": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "cefixime-omeprazole": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "cefixime-metformin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "cefixime-glimepiride": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "cefixime-losartan": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "cefixime-amlodipine": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "cefixime-telmisartan": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "cefixime-atorvastatin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "cefixime-rosuvastatin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "cefixime-simvastatin": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "cefixime-salbutamol": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "cefixime-levosalbutamol": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "cefixime-budesonide": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "cefixime-formoterol": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "cefixime-fluticasone": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "cefixime-tiotropium": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "cefixime-chlorpheniramine": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "cefixime-dextromethorphan": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "cefpodoxime-doxycycline": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "cefpodoxime-ciprofloxacin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "cefpodoxime-levofloxacin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "cefpodoxime-metronidazole": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "cefpodoxime-tinidazole": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "cefpodoxime-cetirizine": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "cefpodoxime-loratadine": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "cefpodoxime-montelukast": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "cefpodoxime-pantoprazole": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "cefpodoxime-rabeprazole": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "cefpodoxime-omeprazole": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "cefpodoxime-metformin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "cefpodoxime-glimepiride": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "cefpodoxime-losartan": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "cefpodoxime-amlodipine": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "cefpodoxime-telmisartan": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "cefpodoxime-atorvastatin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "cefpodoxime-rosuvastatin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "cefpodoxime-simvastatin": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "cefpodoxime-salbutamol": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "cefpodoxime-levosalbutamol": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "cefpodoxime-budesonide": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "cefpodoxime-formoterol": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "cefpodoxime-fluticasone": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "cefpodoxime-tiotropium": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "cefpodoxime-chlorpheniramine": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "cefpodoxime-dextromethorphan": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "doxycycline-ciprofloxacin": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "doxycycline-levofloxacin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "doxycycline-metronidazole": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "doxycycline-tinidazole": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "doxycycline-cetirizine": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "doxycycline-loratadine": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "doxycycline-montelukast": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "doxycycline-pantoprazole": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "doxycycline-rabeprazole": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "doxycycline-omeprazole": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "doxycycline-metformin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "doxycycline-glimepiride": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "doxycycline-losartan": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "doxycycline-amlodipine": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "doxycycline-telmisartan": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "doxycycline-atorvastatin": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "doxycycline-rosuvastatin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "doxycycline-simvastatin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "doxycycline-salbutamol": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "doxycycline-levosalbutamol": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "doxycycline-budesonide": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "doxycycline-formoterol": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "doxycycline-fluticasone": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "doxycycline-tiotropium": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "doxycycline-chlorpheniramine": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "doxycycline-dextromethorphan": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "ciprofloxacin-levofloxacin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "ciprofloxacin-metronidazole": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "ciprofloxacin-tinidazole": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "ciprofloxacin-cetirizine": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "ciprofloxacin-loratadine": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "ciprofloxacin-montelukast": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "ciprofloxacin-pantoprazole": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "ciprofloxacin-rabeprazole": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "ciprofloxacin-omeprazole": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "ciprofloxacin-metformin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "ciprofloxacin-glimepiride": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "ciprofloxacin-losartan": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "ciprofloxacin-amlodipine": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "ciprofloxacin-telmisartan": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "ciprofloxacin-atorvastatin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "ciprofloxacin-rosuvastatin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "ciprofloxacin-simvastatin": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "ciprofloxacin-salbutamol": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "ciprofloxacin-levosalbutamol": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "ciprofloxacin-budesonide": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "ciprofloxacin-formoterol": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "ciprofloxacin-fluticasone": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "ciprofloxacin-tiotropium": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "ciprofloxacin-chlorpheniramine": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "ciprofloxacin-dextromethorphan": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "levofloxacin-metronidazole": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "levofloxacin-tinidazole": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "levofloxacin-cetirizine": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "levofloxacin-loratadine": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "levofloxacin-montelukast": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "levofloxacin-pantoprazole": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "levofloxacin-rabeprazole": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "levofloxacin-omeprazole": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "levofloxacin-metformin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "levofloxacin-glimepiride": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "levofloxacin-losartan": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "levofloxacin-amlodipine": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "levofloxacin-telmisartan": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "levofloxacin-atorvastatin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "levofloxacin-rosuvastatin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "levofloxacin-simvastatin": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "levofloxacin-salbutamol": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "levofloxacin-levosalbutamol": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "levofloxacin-budesonide": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "levofloxacin-formoterol": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "levofloxacin-fluticasone": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "levofloxacin-tiotropium": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "levofloxacin-chlorpheniramine": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "levofloxacin-dextromethorphan": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "metronidazole-tinidazole": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "metronidazole-cetirizine": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "metronidazole-loratadine": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "metronidazole-montelukast": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "metronidazole-pantoprazole": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "metronidazole-rabeprazole": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "metronidazole-omeprazole": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "metronidazole-metformin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "metronidazole-glimepiride": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "metronidazole-losartan": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "metronidazole-amlodipine": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "metronidazole-telmisartan": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    },
+    "metronidazole-atorvastatin": {
+        "severity": "mild",
+        "message": "Minor interaction; monitor symptoms."
+    },
+    "metronidazole-rosuvastatin": {
+        "severity": "moderate",
+        "message": "Use with caution; consult physician if symptoms appear."
+    },
+    "metronidazole-simvastatin": {
+        "severity": "severe",
+        "message": "High-risk combination; avoid unless medically necessary."
+    }
+}
