@@ -718,5 +718,124 @@
     "side_effects": "Gas, constipation.",
     "warnings": "Drink water.",
     "pediatric": { "min_age_months": 12 }
-  }
+  },
+"quetiapine": {
+  "generic_name": "Quetiapine",
+  "class": "Antipsychotic",
+  "description": "Used to treat mental disorders like schizophrenia and bipolar disorder.",
+  "usage": "Schizophrenia, bipolar disorder, depression (adjunct).",
+  "side_effects": "Sleepiness, weight gain, dizziness.",
+  "warnings": "May cause drowsiness; avoid alcohol.",
+  "pediatric": { "min_age_months": 120 }
+},
+
+"qutipin": {
+  "generic_name": "Quetiapine",
+  "class": "Antipsychotic",
+  "description": "Brand of Quetiapine used for mental health conditions.",
+  "usage": "Schizophrenia, bipolar disorder.",
+  "side_effects": "Sleepiness, dizziness.",
+  "warnings": "Take at night due to sedation.",
+  "pediatric": { "min_age_months": 120 }
+},
+
+"olanzapine": {
+  "generic_name": "Olanzapine",
+  "class": "Antipsychotic",
+  "description": "Used for schizophrenia and bipolar disorder.",
+  "usage": "Psychosis, bipolar disorder.",
+  "side_effects": "Weight gain, sedation, increased appetite.",
+  "warnings": "Monitor weight and sugar levels.",
+  "pediatric": { "min_age_months": 156 }
+},
+
+"risperidone": {
+  "generic_name": "Risperidone",
+  "class": "Antipsychotic",
+  "description": "Treats schizophrenia and behavioral disorders.",
+  "usage": "Autism irritability, psychosis.",
+  "side_effects": "Weight gain, hormonal imbalance.",
+  "warnings": "May increase prolactin levels.",
+  "pediatric": { "min_age_months": 60 }
+},
+
+"clonazepam": {
+  "generic_name": "Clonazepam",
+  "class": "Benzodiazepine",
+  "description": "Used for anxiety and seizures.",
+  "usage": "Panic disorder, epilepsy.",
+  "side_effects": "Drowsiness, dependency.",
+  "warnings": "Habit-forming; do not stop suddenly.",
+  "pediatric": { "min_age_months": 120 }
+},
+
+"alprazolam": {
+  "generic_name": "Alprazolam",
+  "class": "Benzodiazepine",
+  "description": "Used for anxiety and panic disorders.",
+  "usage": "Anxiety, panic attacks.",
+  "side_effects": "Sleepiness, dizziness.",
+  "warnings": "Addictive; short-term use only.",
+  "pediatric": { "min_age_months": 216 }
+},
+
+"lorazepam": {
+  "generic_name": "Lorazepam",
+  "class": "Benzodiazepine",
+  "description": "Used for anxiety and sedation.",
+  "usage": "Anxiety, insomnia.",
+  "side_effects": "Drowsiness, confusion.",
+  "warnings": "Avoid alcohol.",
+  "pediatric": { "min_age_months": 216 }
+},
+"sertraline": {
+  "generic_name": "Sertraline",
+  "class": "SSRI Antidepressant",
+  "description": "Used to treat depression, anxiety, and OCD.",
+  "usage": "Depression, anxiety, OCD.",
+  "side_effects": "Nausea, insomnia, dizziness.",
+  "warnings": "Takes 2–4 weeks to work.",
+  "pediatric": { "min_age_months": 216 }
+},
+"quetiapine": {
+  "generic_name": "Quetiapine",
+  "class": "Antipsychotic",
+  "description": "Used for schizophrenia and bipolar disorder.",
+  "usage": "Schizophrenia, bipolar disorder.",
+  "side_effects": "Sleepiness, weight gain.",
+  "warnings": "Take at night; avoid alcohol.",
+  "pediatric": { "min_age_months": 120 }
+},
+
+"lorazepam": {
+  "generic_name": "Lorazepam",
+  "class": "Benzodiazepine",
+  "description": "Used for anxiety and sedation.",
+  "usage": "Anxiety, insomnia.",
+  "side_effects": "Drowsiness.",
+  "warnings": "Habit forming.",
+  "pediatric": { "min_age_months": 216 }
+},
+
+"clonazepam": {
+  "generic_name": "Clonazepam",
+  "class": "Benzodiazepine",
+  "description": "Used for seizures and panic disorder.",
+  "usage": "Epilepsy, anxiety.",
+  "side_effects": "Sleepiness, dizziness.",
+  "warnings": "Do not stop suddenly.",
+  "pediatric": { "min_age_months": 120 }
+},
+
+"sertraline": {
+  "generic_name": "Sertraline",
+  "class": "SSRI",
+  "description": "Antidepressant.",
+  "usage": "Depression, anxiety.",
+  "side_effects": "Nausea, insomnia.",
+  "warnings": "Takes time to work.",
+  "pediatric": { "min_age_months": 216 }
+}
+
+
 }

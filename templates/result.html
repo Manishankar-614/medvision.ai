@@ -5,7 +5,7 @@
 
 <div class="result-container fade-in">
 
-    <div class="result-header" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding: 0 20px;">
+    <div class="result-header" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; padding:0 20px;">
         <h1>Prescription Analysis</h1>
         
         <form action="/download_pdf" method="POST" target="_blank">
@@ -16,58 +16,62 @@
         </form>
     </div>
 
+    <!-- ================= TEXT ================= -->
     <div class="card result-card">
-        <h2 style="margin-bottom: 10px; border-bottom: 2px solid #ddd; padding-bottom: 5px;">Extracted Text</h2>
-        <pre style="white-space: pre-wrap; background: #f8f9fa; padding: 15px; border-radius: 8px; color: #333;">{{ extracted_text }}</pre>
+        <h2>Extracted Text</h2>
+        <pre style="white-space: pre-wrap; background:#f8f9fa; padding:15px; border-radius:8px;">
+{{ extracted_text }}
+        </pre>
     </div>
 
+    <!-- ================= MEDICINES ================= -->
     <div class="card result-card">
-        <h2 style="margin-bottom: 15px;">Detected Medicines</h2>
+        <h2>Detected Medicines</h2>
 
-        {% for med in medicines %}
-        <div class="medicine-card" onclick="toggleDetails(this)">
-            <div class="medicine-header">
-                <span class="med-name" style="font-size: 18px;">{{ med.name | capitalize }}</span>
-                <span class="arrow">▶</span>
-            </div>
-
-            <div class="med-details">
-                <p><strong>Description:</strong> {{ med.info.description }}</p>
-                <p><strong>Usage:</strong> {{ med.info.usage }}</p>
-                <p><strong>Side Effects:</strong> {{ med.info.side_effects }}</p>
-                <p><strong>Warnings:</strong> {{ med.info.warnings }}</p>
+        {% if medicines %}
+            {% for med in medicines %}
+            <div class="medicine-card" onclick="toggleDetails(this)">
                 
-                {% if med.child_dosage %}
-                <div style="margin-top: 10px; padding: 8px; background: #e3f2fd; border-radius: 5px;">
-                     <strong>👶 Child Dosage:</strong> {{ med.child_dosage.dose }}<br>
-                     <small>{{ med.child_dosage.notes }}</small>
+                <div class="medicine-header">
+                    <span class="med-name">{{ med.name | capitalize }}</span>
+                    <span class="arrow">▶</span>
                 </div>
-                {% endif %}
-            </div>
-        </div>
-        {% endfor %}
-    </div>
 
-    <div class="card result-card">
-        <h2 style="margin-bottom: 15px;">Dangerous Interactions</h2>
+                <div class="med-details">
+                    <p><strong>Description:</strong> {{ med.info.description }}</p>
+                    <p><strong>Usage:</strong> {{ med.info.usage }}</p>
+                    <p><strong>Side Effects:</strong> {{ med.info.side_effects }}</p>
+                    <p><strong>Warnings:</strong> {{ med.info.warnings }}</p>
 
-        {% if interactions %}
-            {% for i in interactions[:5] %}
-            <div class="interaction-box severity-{{ i.severity | lower }}">
-                <p><strong>{{ i.pair | upper }}</strong></p>
-                <p><strong>Severity:</strong> {{ i.severity | capitalize }}</p>
-                <p>{{ i.description }}</p>
+                    <!-- ✅ FIXED DOSAGE -->
+                    {% if med.dose and med.dose != "N/A" %}
+                    <div style="margin-top:10px; padding:10px; background:#e3f2fd; border-radius:6px;">
+                        <strong>👶 Child Dosage:</strong> {{ med.dose }}
+                    </div>
+                    {% endif %}
+                </div>
+
             </div>
             {% endfor %}
-
-            {% if interactions|length > 5 %}
-            <p style="text-align: center; color: #888; margin-top: 10px;">
-                <em>And {{ interactions|length - 5 }} more interactions... (Check PDF for full list)</em>
-            </p>
-            {% endif %}
-
         {% else %}
-            <p class="safe" style="color: green; font-weight: bold;">No harmful interactions detected.</p>
+            <p style="color:red;">❌ No medicines detected</p>
+        {% endif %}
+    </div>
+
+    <!-- ================= INTERACTIONS ================= -->
+    <div class="card result-card">
+        <h2>Dangerous Interactions</h2>
+
+        {% if interactions %}
+            {% for i in interactions %}
+            <div class="interaction-box severity-{{ i.severity | lower }}">
+                <p><strong>{{ i.meds | upper }}</strong></p>
+                <p><strong>Severity:</strong> {{ i.severity | capitalize }}</p>
+                <p>{{ i.message }}</p>
+            </div>
+            {% endfor %}
+        {% else %}
+            <p style="color:green; font-weight:bold;">✅ No harmful interactions detected.</p>
         {% endif %}
     </div>
 

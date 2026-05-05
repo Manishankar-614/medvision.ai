@@ -1198,5 +1198,13 @@
     "metronidazole-simvastatin": {
         "severity": "severe",
         "message": "High-risk combination; avoid unless medically necessary."
-    }
+    },
+    "quetiapine-lorazepam": {
+         "severity": "high",
+        "message": "High sedation risk."
+    },
+    "clonazepam-lorazepam": {
+        "severity": "high",
+        "message": "Both benzodiazepines increase overdose risk."
+}
 }
